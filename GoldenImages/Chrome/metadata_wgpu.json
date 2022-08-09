@@ -1,0 +1,409 @@
+{
+  "capturedAt": "2026-11-15T20:32:13.679377+00:00",
+  "width": 512,
+  "height": 512,
+  "tolerance": 2,
+  "results": [
+    {
+      "sample": "Tutorials/Tutorial01_HelloTriangle",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.691
+    },
+    {
+      "sample": "Tutorials/Tutorial02_Cube",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.494
+    },
+    {
+      "sample": "Tutorials/Tutorial03_Texturing",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.521
+    },
+    {
+      "sample": "Tutorials/Tutorial03_Texturing-C",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.528
+    },
+    {
+      "sample": "Tutorials/Tutorial04_Instancing",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.595
+    },
+    {
+      "sample": "Tutorials/Tutorial05_TextureArray",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.592
+    },
+    {
+      "sample": "Tutorials/Tutorial06_Multithreading",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.61
+    },
+    {
+      "sample": "Tutorials/Tutorial07_GeometryShader",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "WebGPU/WebGL do not support geometry shaders.",
+      "seconds": 0.005
+    },
+    {
+      "sample": "Tutorials/Tutorial08_Tessellation",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "WebGPU/WebGL do not support tessellation shaders.",
+      "seconds": 0.005
+    },
+    {
+      "sample": "Tutorials/Tutorial09_Quads",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.889
+    },
+    {
+      "sample": "Tutorials/Tutorial10_DataStreaming",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.907
+    },
+    {
+      "sample": "Tutorials/Tutorial11_ResourceUpdates",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.581
+    },
+    {
+      "sample": "Tutorials/Tutorial12_RenderTarget",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.636
+    },
+    {
+      "sample": "Tutorials/Tutorial13_ShadowMap",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.79
+    },
+    {
+      "sample": "Tutorials/Tutorial14_ComputeShader",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.998
+    },
+    {
+      "sample": "Tutorials/Tutorial16_BindlessResources",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.598
+    },
+    {
+      "sample": "Tutorials/Tutorial17_MSAA",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.549
+    },
+    {
+      "sample": "Tutorials/Tutorial18_Queries",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.525
+    },
+    {
+      "sample": "Tutorials/Tutorial19_RenderPasses",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 1.034
+    },
+    {
+      "sample": "Tutorials/Tutorial20_MeshShader",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "WebGPU/WebGL do not support mesh shaders.",
+      "seconds": 0.008
+    },
+    {
+      "sample": "Tutorials/Tutorial21_RayTracing",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "WebGPU/WebGL do not support ray tracing.",
+      "seconds": 0.006
+    },
+    {
+      "sample": "Tutorials/Tutorial23_CommandQueues",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "Uses unsupported synchronous adapter enumeration and an R16_FLOAT storage texture; its normal-map UAV format patch also reports inconsistent formats.",
+      "seconds": 0.007
+    },
+    {
+      "sample": "Tutorials/Tutorial25_StatePackager",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "The command-line state packager is not built for Web.",
+      "seconds": 0.007
+    },
+    {
+      "sample": "Tutorials/Tutorial26_StateCache",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 2.243
+    },
+    {
+      "sample": "Tutorials/Tutorial29_OIT",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 1.457
+    },
+    {
+      "sample": "Samples/Atmosphere",
+      "mode": "wgpu",
+      "status": "skipped",
+      "message": "Linux Chrome with SwiftShader does not complete a capture within 300 seconds, including with the Tint fix; hardware WebGPU captures succeed.",
+      "seconds": 0.008
+    },
+    {
+      "sample": "Samples/GLTFViewer",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 6.887
+    },
+    {
+      "sample": "Samples/NuklearDemo",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 0.66
+    },
+    {
+      "sample": "Samples/Shadows",
+      "mode": "wgpu",
+      "environment": {
+        "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "cores": 24,
+        "adapter": {
+          "vendor": "google",
+          "architecture": "swiftshader",
+          "description": ""
+        }
+      },
+      "status": "passed",
+      "message": "Captured",
+      "seconds": 1.496
+    }
+  ]
+}
